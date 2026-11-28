@@ -26,8 +26,7 @@
     <link rel="icon" href="/Favicon.ico" sizes="any" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="stylesheet" href="css/styles.css?v=20261021c" />
-    <link rel="stylesheet" href="css/carousel.css?v=20261025b" />
-    <link rel="stylesheet" href="css/home.css?v=20261025f" />
+    <link rel="stylesheet" href="css/home.css?v=20261128a" />
   </head>
   <body class="home">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -65,148 +64,124 @@
         </div>
       </section>
 
-      <section class="home-work" id="work">
+      <section class="home-work" id="work" aria-labelledby="work-heading">
         <div class="home-work__inner">
-          <div class="carousel" data-carousel data-carousel-loop data-carousel-label="projects">
-            <div class="home-work__head">
-              <h2 class="home-kicker" id="work-heading">Selected work</h2>
-              <div class="carousel__nav">
-                <button
-                  type="button"
-                  class="carousel__arrow carousel__arrow--prev"
-                  data-carousel-prev
-                  aria-label="Previous projects"
-                ></button>
-                <p class="carousel__count" data-carousel-count aria-hidden="true">1 / 4</p>
-                <button
-                  type="button"
-                  class="carousel__arrow carousel__arrow--next"
-                  data-carousel-next
-                  aria-label="Next projects"
-                ></button>
-                <p class="carousel__status" data-carousel-status aria-live="polite"></p>
-              </div>
+          <h2 class="home-kicker" id="work-heading">Selected work</h2>
+          <div class="home-work__cols">
+            <div class="home-work__col">
+              <article class="work-card work-card--sm">
+                <a class="work-card__link" href="subscription-manager.html">
+                  <div class="work-card__media work-card__media--sm">
+                    <img
+                      src="assets/home/work/work-sm.jpg"
+                      alt=""
+                      width="4096"
+                      height="2731"
+                    />
+                  </div>
+                  <h3>Helping customers take<br class="home-br" /> control of recurring spending</h3>
+                  <p class="work-card__meta">PNC / Product Design · Consumer banking</p>
+                </a>
+              </article>
+
+              <article class="work-card work-card--bofa">
+                <div class="work-card__media work-card__media--bofa">
+                  <div class="work-card__shot">
+                    <img
+                      src="assets/home/work/work-bofa.jpg"
+                      alt="Bank of America guide to digital wallets and contactless payments"
+                      width="1048"
+                      height="4096"
+                    />
+                  </div>
+                </div>
+                <h3>Making digital payments easier to understand and use</h3>
+                <p class="work-card__meta">Bank of America / Web Redesign · Consumer banking</p>
+              </article>
             </div>
-            <div
-              class="carousel__viewport"
-              data-carousel-viewport
-              tabindex="0"
-              aria-roledescription="carousel"
-              aria-labelledby="work-heading"
-            >
-              <div class="carousel__track" data-carousel-track>
-            <article class="home-project carousel__slide">
-              <div class="home-project__media home-project__media--agent">
-                <img
-                  src="assets/home/project-agent.png"
-                  alt="Visa agent marketplace interface"
-                  width="4096"
-                  height="2913"
-                />
-              </div>
-              <p class="home-project__meta">Visa / Product&nbsp;Design · AI</p>
-              <h3>Designing Visa’s first enterprise agent marketplace</h3>
-              <p class="home-project__text">
-                Shaped the product model and MVP for<br class="home-br" />
-                an enterprise AI marketplace launched to<br class="home-br" />
-                2,000+ employees in two months.
-              </p>
-              <a class="home-project__link" href="agent-marketplace.html">
-                View project
-                <img src="assets/home/arrow-up-right-blue.svg" alt="" width="24" height="24" />
-              </a>
-            </article>
 
-            <article class="home-project carousel__slide">
-              <div class="home-project__media home-project__media--phones">
-                <div class="home-phone home-phone--sub-a">
-                  <img
-                    src="assets/home/subscription-year.png"
-                    alt="Subscription manager year view on a phone"
-                    width="1179"
-                    height="3774"
-                  />
-                </div>
-                <div class="home-phone home-phone--sub-b">
-                  <img
-                    src="assets/home/subscription-detail.png"
-                    alt=""
-                    width="1179"
-                    height="3904"
-                  />
-                </div>
-              </div>
-              <p class="home-project__meta">PNC / Product&nbsp;Design · Consumer banking</p>
-              <h3>Helping customers take control of recurring spending</h3>
-              <p class="home-project__text">
-                Designed and tested an experience for viewing, managing, and canceling subscriptions.
-              </p>
-              <a class="home-project__link" href="subscription-manager.html">
-                View project
-                <img src="assets/home/arrow-up-right-blue.svg" alt="" width="24" height="24" />
-              </a>
-            </article>
+            <div class="home-work__col">
+              <article class="work-card work-card--agent">
+                <a class="work-card__link" href="agent-marketplace.html">
+                  <div class="work-card__media work-card__media--agent">
+                    <img
+                      src="assets/home/work/work-agent.png"
+                      alt=""
+                      width="4096"
+                      height="2913"
+                    />
+                  </div>
+                  <h3>Designing Visa’s first enterprise agent marketplace</h3>
+                  <p class="work-card__meta">Visa / Product Design · AI</p>
+                </a>
+              </article>
 
-            <article class="home-project carousel__slide">
-              <div class="home-project__media home-project__media--phones">
-                <div class="home-phone home-phone--citi-a">
+              <article class="work-card work-card--smb">
+                <div class="work-card__media work-card__media--smb">
                   <img
-                    src="assets/home/citi-monthly.png"
-                    alt="Citi mobile banking monthly overview for November"
-                    width="1179"
-                    height="2556"
+                    src="assets/home/work/work-smb.jpg"
+                    alt="Person working on a laptop among shipping boxes"
+                    width="4096"
+                    height="2678"
                   />
+                  <p class="work-card__soon">Coming soon</p>
                 </div>
-                <div class="home-phone home-phone--citi-b">
-                  <img
-                    src="assets/home/citi-screen.png"
-                    alt=""
-                    width="1179"
-                    height="2556"
-                  />
-                </div>
-              </div>
-              <p class="home-project__meta">Citi / Mobile Banking</p>
-              <h3>Bringing a new mobile banking experience to life</h3>
-              <p class="home-project__text">
-                Helped build Citi’s mobile app from the ground up, designing banking features, interactions, and visual experiences.
-              </p>
-              <a class="home-project__link" href="citi-mobile-banking.html">
-                View project
-                <img src="assets/home/arrow-up-right-blue.svg" alt="" width="24" height="24" />
-              </a>
-            </article>
+                <h3>Understanding the barriers to small business growth</h3>
+                <p class="work-card__meta">Truist / Experience Strategy · Small Business Banking</p>
+              </article>
+            </div>
 
-            <article class="home-project carousel__slide">
-              <div class="home-project__media home-project__media--phones">
-                <div class="home-phone home-phone--loy-a">
+            <div class="home-work__col">
+              <article class="work-card work-card--citi">
+                <a class="work-card__link" href="citi-mobile-banking.html">
+                  <div class="work-card__media work-card__media--citi">
+                    <img
+                      class="work-card__bg"
+                      src="assets/home/work/work-citi-bg.svg"
+                      alt=""
+                      width="367"
+                      height="281"
+                    />
+                    <img
+                      class="work-card__phone work-card__phone--a"
+                      src="assets/home/work/work-citi-1.png"
+                      alt=""
+                      width="1179"
+                      height="2556"
+                    />
+                    <img
+                      class="work-card__phone work-card__phone--b"
+                      src="assets/home/work/work-citi-2.png"
+                      alt=""
+                      width="1179"
+                      height="2556"
+                    />
+                    <img
+                      class="work-card__phone work-card__phone--c"
+                      src="assets/home/work/work-citi-3.png"
+                      alt=""
+                      width="1179"
+                      height="2556"
+                    />
+                  </div>
+                  <h3>Bringing a new mobile banking experience to life</h3>
+                  <p class="work-card__meta">Citi / Mobile Banking</p>
+                </a>
+              </article>
+
+              <article class="work-card work-card--border">
+                <div class="work-card__media work-card__media--border">
                   <img
-                    src="assets/home/loyalty-detail.png"
-                    alt="Kohl's loyalty reward detail on a phone"
-                    width="1125"
-                    height="2436"
+                    src="assets/home/work/work-crossborder.jpg"
+                    alt="Person using a phone in a bright room"
+                    width="4096"
+                    height="2458"
                   />
+                  <p class="work-card__soon">Coming soon</p>
                 </div>
-                <div class="home-phone home-phone--loy-b">
-                  <img
-                    src="assets/home/loyalty-personalize.png"
-                    alt=""
-                    width="1125"
-                    height="2436"
-                  />
-                </div>
-              </div>
-              <p class="home-project__meta">kOHL’S/ Design&nbsp;Strategy · Loyalty</p>
-              <h3>Reimagining the in-app loyalty experience</h3>
-              <p class="home-project__text">
-                Turned a broad engagement brief into a prioritized roadmap and future-state concepts.
-              </p>
-              <a class="home-project__link" href="loyalty.html">
-                View project
-                <img src="assets/home/arrow-up-right-blue.svg" alt="" width="24" height="24" />
-              </a>
-            </article>
-              </div>
+                <h3>Making easier to move money across borders</h3>
+                <p class="work-card__meta">PNC / Product Design · Cross-Border payments</p>
+              </article>
             </div>
           </div>
         </div>
@@ -216,6 +191,9 @@
         <div class="home-guides__inner">
           <h2 class="home-kicker">What guides my work</h2>
           <div class="home-guides__list">
+            <p class="home-guides__lead">
+              My approach to design continues to evolve. I bring together human insight, creativity, and rigor, and use AI as a tool to deepen my understanding, expand my creative exploration, and turn ideas into meaningful product experiences.
+            </p>
             <article class="home-principle">
               <p class="home-principle__index">/01&nbsp;&nbsp;Find the direction</p>
               <img class="home-principle__rule" src="assets/home/divider-rule.svg" alt="" width="701" height="1" />
@@ -280,7 +258,7 @@
                 Today, I work across payments at Visa, bringing product design, research, and strategy together to shape complex product challenges. Before that, I helped define future mobile banking experiences at Citi. My agency years built the foundation for how I still work today: adapt quickly, learn fast, and stay curious in unfamiliar problem spaces.
               </p>
               <p>
-                What comes next is about helping define a new generation of AI-native products that remain deeply human-led. I want to bring together what I’ve learned about people, products, creativity, and rigor to build technology that expands opportunity, improves everyday life, and makes the benefits of AI useful to more people.
+                What comes next is about helping define a new generation of AI-native products that remain deeply human-led. I’m interested in what this technology can make possible for people: expanding access to opportunity, improving everyday life, and addressing needs that have long been underserved.
               </p>
             </div>
           </div>
@@ -401,6 +379,7 @@
         <p>Designed with intention.</p>
       </div>
     </footer>
+    <script src="js/work-parallax.js?v=20261128a"></script>
     <script>
       (function () {
         document.querySelectorAll("[data-copy-email]").forEach(function (button) {
@@ -450,7 +429,6 @@
         });
       })();
     </script>
-    <script src="js/carousel.js?v=20261025d"></script>
     <script>
       (function () {
         var meta = document.querySelector('meta[name="theme-color"]');
