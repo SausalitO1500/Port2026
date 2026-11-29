@@ -1084,3 +1084,265 @@ body.home .home-principle h3 {
     display: block;
   }
 }
+
+/* ---------- Phone homepage — Figma Home / Mobile / 390 (1160:82)
+   Desktop rules above stay intact. Gallery tracks are positioned in
+   js/work-parallax.js, which adds body.home-gallery-mobile. ---------- */
+
+@media (max-width: 480px) {
+  .home-nav__bar {
+    height: auto;
+    min-height: 0;
+    gap: 8px;
+    padding: 28px 24px 16px;
+  }
+
+  .home-nav__logo img {
+    width: 76px;
+    height: auto;
+  }
+
+  .home-nav__links {
+    column-gap: 24px;
+    row-gap: 8px;
+  }
+
+  .home-nav__links a,
+  .home-nav__mail {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    font-variation-settings: "opsz" 14, "wght" 700;
+  }
+
+  .home-nav__mail {
+    flex-basis: 100%;
+    font-size: 14px;
+  }
+
+  .home-hero__inner {
+    min-height: 0;
+    gap: 28px;
+    padding: 56px 24px 72px;
+  }
+
+  .home-hero h1 {
+    font-size: 36px;
+    line-height: 40px;
+    font-variation-settings: "opsz" 36, "wght" 600;
+  }
+
+  .home-hero p {
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  body.home .home-kicker {
+    font-size: 13px;
+    line-height: 22px;
+    letter-spacing: 2.6px;
+  }
+
+  .home-work__inner {
+    padding-top: 72px;
+    padding-bottom: 72px;
+  }
+
+  body.home .home-work .home-kicker {
+    margin-bottom: 32px;
+    color: #000000;
+  }
+
+  body.home .work-card h3 {
+    margin-top: 12px;
+    font-size: 18px;
+    line-height: 21px;
+    font-variation-settings: "opsz" 18, "wght" 600;
+  }
+
+  .work-card__meta {
+    margin-top: 6px;
+    font-size: 12px;
+    line-height: 17px;
+  }
+
+  .work-card__phone {
+    border-radius: 5.33px;
+  }
+
+  .work-card__media--agent img,
+  .work-card__shot {
+    border-radius: 1.78px;
+  }
+
+  .work-card__media--smb .work-card__soon,
+  .work-card__media--border .work-card__soon {
+    left: 10px;
+    top: 10px;
+    width: auto;
+    height: auto;
+    padding: 4px 8px;
+    font-size: 11px;
+    line-height: 14px;
+  }
+
+  body.home-gallery-mobile .home-work__cols {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 0 16px;
+    align-items: start;
+  }
+
+  body.home-gallery-mobile .home-work__col {
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+    min-width: 0;
+  }
+
+  body.home-gallery-mobile .home-work__col:nth-child(2) {
+    padding-top: 48px;
+  }
+
+  body.home-gallery-mobile .home-work__col:nth-child(3) {
+    display: none;
+  }
+
+  body.home-gallery-mobile .work-card {
+    order: 0;
+  }
+
+  .home-guides .home-kicker {
+    color: #000000;
+  }
+
+  .home-guides__inner {
+    gap: 28px;
+    padding-top: 72px;
+    padding-bottom: 80px;
+  }
+
+  .home-guides__lead {
+    margin: 0 0 64px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .home-principle + .home-principle {
+    margin-top: 64px;
+  }
+
+  .home-principle__index {
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .home-principle__rule {
+    width: 100%;
+    max-width: 100%;
+    margin: 24px 0 0;
+  }
+
+  body.home .home-principle h3 {
+    max-width: none;
+    margin-top: 24px;
+    font-size: 32px;
+    line-height: 36px;
+    font-variation-settings: "opsz" 32, "wght" 600;
+  }
+
+  .home-principle__body {
+    margin-top: 24px;
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .home-chips {
+    margin-top: 24px;
+  }
+
+  .home-chip {
+    width: auto;
+    height: auto;
+    padding: 8px 12px;
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .home-about__inner {
+    gap: 32px;
+    padding-top: 72px;
+    padding-bottom: 72px;
+  }
+
+  .home-about__copy {
+    gap: 32px;
+    max-width: none;
+  }
+
+  .home-about h2 {
+    max-width: none;
+    font-size: 32px;
+    line-height: 36px;
+    font-variation-settings: "opsz" 32, "wght" 600;
+  }
+
+  .home-about__body {
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .home-about__photo {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 342 / 493.4669;
+  }
+
+  .home-path__inner {
+    gap: 40px;
+    padding-bottom: 72px;
+  }
+
+  .home-path__intro p {
+    margin-top: 24px;
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .home-path__cols {
+    row-gap: 40px;
+  }
+
+  body.home .home-path__col h3 {
+    font-size: 15px;
+    line-height: 24px;
+    letter-spacing: 3px;
+    font-variation-settings: "opsz" 14, "wght" 900;
+  }
+
+  .home-path__role,
+  .home-path__col h3 + .home-path__role {
+    margin-top: 20px;
+  }
+
+  .home-path__years,
+  .home-path__title {
+    height: auto;
+  }
+
+  .home-path__years {
+    line-height: 20px;
+  }
+
+  .home-path__title {
+    margin-top: 4px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+@media (max-width: 480px) and (prefers-reduced-motion: reduce) {
+  body.home-gallery-mobile .home-work__col {
+    transform: none !important;
+  }
+}
